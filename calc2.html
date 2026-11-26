@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание 6</title>
+    <link rel="stylesheet" href="style_calc.css">
+    <script src="script2.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+
+            <img class="logo"
+                 src="wtpfl4up_lg.jpg"
+                 alt="Логотип сайта">
+
+            <h1>Мой сайт</h1>
+
+        </div>
+    </header>
+
+
+    <nav>
+        <div class="nav-content">
+
+            <a href="index.html">Меню с ДЗ</a>
+            <a href="calc.html">Калькулятор</a>
+            <a href="about/page%202.html">Страница 2</a>
+
+        </div>
+    </nav>
+
+
+    <main class="content">
+
+        <h2>Калькулятор стоимости заказа</h2>
+
+        <form id="calc-form">
+
+            <label>
+                Количество товара:<br>
+
+                <input name="field1"
+                       id="quantity"
+                       type="text"
+                       value="1"
+                       placeholder="Введите количество">
+            </label>
+
+            <br>
+
+            <fieldset>
+                <legend>Выберите товар:</legend>
+
+                <label>
+                    <input type="radio"
+                           name="prodType"
+                           value="1"
+                           checked>
+                    Кабан (70 тыс. руб.)
+                </label>
+                <br>
+
+                <label>
+                    <input type="radio"
+                           name="prodType"
+                           value="2">
+                    Лошадь (150 тыс. руб.)
+                </label>
+                <br>
+
+                <label>
+                    <input type="radio"
+                           name="prodType"
+                           value="3">
+                    Индюк (40 тыс. руб.)
+                </label>
+            </fieldset>
+
+            <div id="options-block">
+                <label>
+                    Выберите опцию:<br>
+
+                    <select name="prodOptions" id="options">
+                        <option value="option1">Обычная порода</option>
+                        <option value="option2">Племенная порода (+30 тыс. руб.)</option>
+                        <option value="option3">Чемпионская порода (+80 тыс. руб.)</option>
+                    </select>
+                </label>
+            </div>
+
+            <div id="properties-block">
+                <label>
+                    <input type="checkbox"
+                           name="prop1"
+                           id="prop1">
+                    Доставка (+5 тыс. руб.)
+                </label>
+            </div>
+
+        </form>
+
+        <div id="result"></div>
+
+    </main>
+
+
+    <footer>
+        <div class="footer-content">
+            (с) Биденко Владислав
+        </div>
+    </footer>
+
+</body>
+
+</html>
