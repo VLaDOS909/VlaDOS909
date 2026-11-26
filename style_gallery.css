@@ -1,0 +1,81 @@
+.slider {
+    display: flex;
+    align-items: center;
+}
+
+.slider-viewport {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.slider-track {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.slide {
+    flex: 0 0 33.3333%;
+    padding: 0 5px;
+    box-sizing: border-box;
+}
+
+.slide img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.slider-arrow {
+    flex: 0 0 auto;
+    width: 40px;
+    height: 40px;
+    margin: 0 5px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: #ccc;
+    color: #000;
+    cursor: pointer;
+}
+
+.slider-arrow:hover {
+    background-color: #aaa;
+}
+
+.slider-arrow svg {
+    display: block;
+    margin: 0 auto;
+}
+
+.pager {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.pager-dots button {
+    width: 14px;
+    height: 14px;
+    margin: 0 5px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background-color: #ccc;
+    cursor: pointer;
+}
+
+.pager-dots button.active {
+    background-color: #000;
+}
+
+.pager-text {
+    font-weight: bold;
+}
+
+
+/* Смартфоны: одно изображение на экране. */
+@media screen and (max-width: 600px) {
+    .slide {
+        flex: 0 0 100%;
+    }
+}

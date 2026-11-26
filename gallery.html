@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание 7</title>
+    <link rel="stylesheet" href="style_calc.css">
+    <link rel="stylesheet" href="style_gallery.css">
+    <script src="jquery-3.4.1.min.js"></script>
+    <script src="gallery.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+
+            <img class="logo"
+                 src="wtpfl4up_lg.jpg"
+                 alt="Логотип сайта">
+
+            <h1>Мой сайт</h1>
+
+        </div>
+    </header>
+
+
+    <nav>
+        <div class="nav-content">
+
+            <a href="index.html">Меню с ДЗ</a>
+            <a href="calc.html">Калькулятор</a>
+            <a href="gallery.html">Галерея</a>
+
+        </div>
+    </nav>
+
+
+    <main class="content">
+
+        <h2>Галерея изображений</h2>
+
+        <div class="slider" id="slider">
+
+            <button type="button"
+                    class="slider-arrow slider-prev"
+                    id="slider-prev"
+                    aria-label="Назад">
+                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                    <path d="M15 4 L7 12 L15 20" fill="none" stroke="currentColor" stroke-width="3"></path>
+                </svg>
+            </button>
+
+            <div class="slider-viewport" id="slider-viewport">
+                <div class="slider-track" id="slider-track">
+
+                    <div class="slide"><img src="476327545.webp" width="400" height="300" alt="Изображение 1"></div>
+                    <div class="slide"><img src="qwet.jfif" width="400" height="300" alt="Изображение 2"></div>
+                    <div class="slide"><img src="Sus_scrofa_cristatus.jpg" width="400" height="300" alt="Изображение 3"></div>
+                    <div class="slide"><img src="poi.jfif" width="400" height="300" alt="Изображение 4"></div>
+                    <div class="slide"><img src="ert.jfif" width="400" height="300" alt="Изображение 5"></div>
+                    <div class="slide"><img src="qaz.jfif" width="400" height="300" alt="Изображение 6"></div>
+                    <div class="slide"><img src="rty.jpg" width="400" height="300" alt="Изображение 7"></div>
+                    <div class="slide"><img src="ooo.jpg" width="400" height="300" alt="Изображение 8"></div>
+
+                </div>
+            </div>
+
+            <button type="button"
+                    class="slider-arrow slider-next"
+                    id="slider-next"
+                    aria-label="Вперёд">
+                <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                    <path d="M9 4 L17 12 L9 20" fill="none" stroke="currentColor" stroke-width="3"></path>
+                </svg>
+            </button>
+
+        </div>
+
+        <div class="pager">
+            <div class="pager-dots" id="pager-dots"></div>
+            <div class="pager-text" id="pager-text"></div>
+        </div>
+
+    </main>
+
+
+    <footer>
+        <div class="footer-content">
+            (с) Биденко Владислав
+        </div>
+    </footer>
+
+</body>
+
+</html>
