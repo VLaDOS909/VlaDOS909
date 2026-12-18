@@ -2,7 +2,7 @@
 "use strict";
 
 // Адрес формы на сервисе formcarry.com (замените YOUR_FORM_ID на свой).
-const FORM_URL = "https://formcarry.com/s/YOUR_FORM_ID";
+const FORM_URL = "https://formcarry.com/s/mq_GjV4EReL";
 const STORAGE_KEY = "feedbackForm";
 const POPUP_HASH = "#feedback";
 const FIELDS = ["fio", "email", "phone", "organization", "message"];
