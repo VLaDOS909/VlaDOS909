@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание 8</title>
+    <link rel="stylesheet" href="style_calc.css">
+    <link rel="stylesheet" href="style_feedback.css">
+    <script src="feedback.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+
+            <img class="logo"
+                 src="wtpfl4up_lg.jpg"
+                 alt="Логотип сайта">
+
+            <h1>Мой сайт</h1>
+
+        </div>
+    </header>
+
+
+    <nav>
+        <div class="nav-content">
+
+            <a href="index.html">Меню с ДЗ</a>
+            <a href="calc.html">Калькулятор</a>
+            <a href="gallery.html">Галерея</a>
+            <a href="feedback.html">Обратная связь</a>
+
+        </div>
+    </nav>
+
+
+    <main class="content">
+
+        <h2>Обратная связь</h2>
+
+        <p>Если у вас есть вопросы, напишите нам.</p>
+
+        <button type="button" id="open-form">Написать нам</button>
+
+    </main>
+
+
+    <footer>
+        <div class="footer-content">
+            (с) Биденко Владислав
+        </div>
+    </footer>
+
+
+    <div class="popup" id="popup" hidden>
+        <div class="popup-window" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+
+            <button type="button"
+                    class="popup-close"
+                    id="close-form"
+                    aria-label="Закрыть">&times;</button>
+
+            <h2 id="popup-title">Форма обратной связи</h2>
+
+            <form id="feedback-form" action="#" method="POST">
+
+                <label>
+                    <span>ФИО:</span>
+                    <input name="fio"
+                           type="text"
+                           pattern="[А-Яа-яЁёA-Za-z\- ]+"
+                           placeholder="Введите ваше ФИО"
+                           required>
+                </label>
+
+                <label>
+                    <span>Email:</span>
+                    <input name="email"
+                           type="email"
+                           placeholder="Введите вашу почту"
+                           required>
+                </label>
+
+                <label>
+                    <span>Телефон:</span>
+                    <input name="phone"
+                           type="tel"
+                           pattern="\+?[0-9]{10,15}"
+                           placeholder="+79001234567"
+                           required>
+                </label>
+
+                <label>
+                    <span>Организация:</span>
+                    <input name="organization"
+                           type="text"
+                           placeholder="Введите организацию">
+                </label>
+
+                <label>
+                    <span>Сообщение:</span>
+                    <textarea name="message"
+                              placeholder="Введите сообщение"
+                              required></textarea>
+                </label>
+
+                <label class="agreement">
+                    <input name="agreement"
+                           type="checkbox"
+                           required>
+                    С политикой обработки персональных данных ознакомлен (а)
+                </label>
+
+                <button type="submit" id="send-button">Отправить</button>
+
+            </form>
+
+            <div class="form-message" id="form-message" role="status"></div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
